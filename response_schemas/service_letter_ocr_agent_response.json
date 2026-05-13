@@ -1,0 +1,38 @@
+{
+  "agent_name": "Service Letter OCR Agent",
+  "agent_id": "69bcd14910fecd5fe4a52aa7",
+  "description": "Extracts all details from service letters with special focus on Name, Company, Dates, designation, and service period.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "company": "string",
+    "designation": "string",
+    "joining_date": "string",
+    "leaving_date": "string",
+    "service_period": "string",
+    "additional_fields": [
+      {
+        "field_name": "string",
+        "field_value": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "company": "sample string",
+    "designation": "sample string",
+    "joining_date": "sample string",
+    "leaving_date": "sample string",
+    "service_period": "sample string",
+    "additional_fields": [
+      {
+        "field_name": "sample string",
+        "field_value": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

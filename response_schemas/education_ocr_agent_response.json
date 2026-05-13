@@ -1,0 +1,46 @@
+{
+  "agent_name": "Education OCR Agent",
+  "agent_id": "69bcd1499603294532dfb0e2",
+  "description": "Extracts all information from educational documents with special focus on Mentor Name, Candidate Name, Dates, institution details, and qualification information.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "mentor_name": "string",
+    "candidate_name": "string",
+    "dates": [
+      {
+        "date_type": "string",
+        "date_value": "string"
+      }
+    ],
+    "institution": "string",
+    "qualification": "string",
+    "additional_fields": [
+      {
+        "field_name": "string",
+        "field_value": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "mentor_name": "sample string",
+    "candidate_name": "sample string",
+    "dates": [
+      {
+        "date_type": "sample string",
+        "date_value": "sample string"
+      }
+    ],
+    "institution": "sample string",
+    "qualification": "sample string",
+    "additional_fields": [
+      {
+        "field_name": "sample string",
+        "field_value": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

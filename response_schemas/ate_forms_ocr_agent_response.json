@@ -1,0 +1,38 @@
+{
+  "agent_name": "ATE Forms OCR Agent",
+  "agent_id": "69bcd148d8fdab318be1b9d4",
+  "description": "Extracts all relevant data from uploaded ATE forms including candidate details, form fields, dates, and compliance information. Returns structured key-value pairs.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "extracted_fields": [
+      {
+        "field_name": "string",
+        "field_value": "string"
+      }
+    ],
+    "candidate_name": "string",
+    "form_number": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "extracted_fields": [
+      {
+        "field_name": "sample string",
+        "field_value": "sample string"
+      }
+    ],
+    "candidate_name": "sample string",
+    "form_number": "sample string",
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

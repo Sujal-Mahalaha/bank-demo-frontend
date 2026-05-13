@@ -1,0 +1,34 @@
+{
+  "agent_name": "MOJ Check Agent",
+  "agent_id": "69bcd149bdfdaf72029703d2",
+  "description": "Analyzes Ministry of Justice documents to determine if anything is listed. Returns a clear Yes/No verdict with any listed items if present.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "verdict": "string",
+    "is_listed": "boolean",
+    "candidate_name": "string",
+    "document_date": "string",
+    "listed_items": [
+      {
+        "item_description": "string",
+        "details": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "verdict": "sample string",
+    "is_listed": false,
+    "candidate_name": "sample string",
+    "document_date": "sample string",
+    "listed_items": [
+      {
+        "item_description": "sample string",
+        "details": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

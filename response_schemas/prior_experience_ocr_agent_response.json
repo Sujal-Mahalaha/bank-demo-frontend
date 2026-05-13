@@ -1,0 +1,48 @@
+{
+  "agent_name": "Prior Experience OCR Agent",
+  "agent_id": "69bcd149a18b606ca8731716",
+  "description": "Extracts prior experience details from uploaded documents with special focus on Name, Company, Dates, role titles, and employment duration.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "experiences": [
+      {
+        "company": "string",
+        "role": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "duration": "string",
+        "responsibilities": "string"
+      }
+    ],
+    "additional_fields": [
+      {
+        "field_name": "string",
+        "field_value": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "experiences": [
+      {
+        "company": "sample string",
+        "role": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "duration": "sample string",
+        "responsibilities": "sample string"
+      }
+    ],
+    "additional_fields": [
+      {
+        "field_name": "sample string",
+        "field_value": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

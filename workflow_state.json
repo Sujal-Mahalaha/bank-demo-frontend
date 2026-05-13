@@ -1,0 +1,57 @@
+{
+  "app_name": "Bank Demo (CA) Document Verification Portal",
+  "agents": [
+    {
+      "agent_id": "69bcd148d8fdab318be1b9d4",
+      "name": "ATE Forms OCR Agent",
+      "step_number": 1,
+      "description": "Extracts all relevant data from uploaded ATE forms including candidate details, form fields, dates, and compliance information.",
+      "response_schema_file": "response_schemas/ate_forms_ocr_agent_response.json"
+    },
+    {
+      "agent_id": "69bcd1499603294532dfb0e2",
+      "name": "Education OCR Agent",
+      "step_number": 2,
+      "description": "Extracts all information from educational documents with special focus on Mentor Name, Candidate Name, Dates, institution details, and qualification information.",
+      "response_schema_file": "response_schemas/education_ocr_agent_response.json"
+    },
+    {
+      "agent_id": "69bcd149bdfdaf72029703d2",
+      "name": "MOJ Check Agent",
+      "step_number": 3,
+      "description": "Analyzes Ministry of Justice documents to determine if anything is listed. Returns a clear Yes/No verdict with any listed items if present.",
+      "response_schema_file": "response_schemas/moj_check_agent_response.json"
+    },
+    {
+      "agent_id": "69bcd149a18b606ca8731716",
+      "name": "Prior Experience OCR Agent",
+      "step_number": 4,
+      "description": "Extracts prior experience details from uploaded documents with special focus on Name, Company, Dates, role titles, and employment duration.",
+      "response_schema_file": "response_schemas/prior_experience_ocr_agent_response.json"
+    },
+    {
+      "agent_id": "69bcd14910fecd5fe4a52aa7",
+      "name": "Service Letter OCR Agent",
+      "step_number": 5,
+      "description": "Extracts all details from service letters with special focus on Name, Company, Dates, designation, and service period.",
+      "response_schema_file": "response_schemas/service_letter_ocr_agent_response.json"
+    }
+  ],
+  "database": {
+    "db_name": "app_anz-ocr-brilliant-spark-yxoh",
+    "collections": ["verification_sessions", "step_results"],
+    "provider": "mongodb"
+  },
+  "workflow": {
+    "nodes": [
+      "input_node",
+      "ate_forms_agent",
+      "education_agent",
+      "moj_check_agent",
+      "prior_experience_agent",
+      "service_letter_agent",
+      "output_node"
+    ],
+    "flow": "Input -> ATE Forms OCR -> Education OCR -> MOJ Check -> Prior Experience OCR -> Service Letter OCR -> Output"
+  }
+}
